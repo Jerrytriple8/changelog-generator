@@ -1,0 +1,18 @@
+{
+  "types": {
+    "feat": "Added",
+    "fix": "Fixed",
+    "docs": "Documentation",
+    "style": "Styling",
+    "refactor": "Changed",
+    "perf": "Performance",
+    "test": "Testing",
+    "chore": "Maintenance",
+    "build": "Build",
+    "ci": "CI/CD",
+    "revert": "Reverted"
+  },
+  "commitUrl": "https://github.com/{owner}/{repo}/commit/{hash}",
+  "issueUrl": "https://github.com/{owner}/{repo}/issues/{id}",
+  "compareUrl": "https://github.com/{owner}/{repo}/compare/{from}...{to}"
+}
